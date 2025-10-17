@@ -1,0 +1,73 @@
+body{
+    background-image: url('../img/fondo/fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+h1{
+    font-family: 'Bangers', cursive;
+    font-size: 60px;
+    /* Ajusta el tamaño según lo necesites */
+    font-weight: bold;
+    color: #ffeb3b;
+    /* Un color amarillo similar al logo de Dragon Ball */
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.650);
+    /* Sombra para darle más impacto */
+}
+
+#vs{
+    font-family: 'Bangers', cursive;
+    font-size: 60px;
+    /* Ajusta el tamaño según lo necesites */
+    font-weight: bold;
+    color: #ffeb3b;
+    /* Un color amarillo similar al logo de Dragon Ball */
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.650);
+    /* Sombra para darle más impacto */
+}
+
+#victorias{
+    font-family: 'Bangers', cursive;
+    font-size: 40px;
+    /* Ajusta el tamaño según lo necesites */
+    font-weight: bold;
+    color: #ffeb3b;
+    /* Un color amarillo similar al logo de Dragon Ball */
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.650);
+    /* Sombra para darle más impacto */
+}
+
+#seleccion_personaje1, #seleccion_personaje2{
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+#nombre_personaje1, #username1, #victoriasp1{
+    font-weight: bold;
+    color: red;
+    /* Un color amarillo similar al logo de Dragon Ball */
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.650);
+}
+
+#nombre_personaje2, #username2, #victoriasp2{
+    font-weight: bold;
+    color: blue;
+    /* Un color amarillo similar al logo de Dragon Ball */
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.650);
+}
+
+#username_py1{
+    background-color: rgba(140, 6, 6, 0.453);
+}
+
+#username_py2{
+    background-color: rgba(8, 8, 181, 0.456);
+}
+
+#img_personaje1, #img_personaje2{
+    width: 300px;
+    height: 400px;
+}
